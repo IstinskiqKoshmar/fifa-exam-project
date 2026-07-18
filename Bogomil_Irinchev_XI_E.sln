@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{8C4985CF-F6F9-40EE-A3F6-5D035A6C748B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FifaApp.Core", "src\FifaApp.Core\FifaApp.Core.csproj", "{2AAB7D10-2C09-4BBA-B578-E9B3CFFD4956}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FifaApp.Data", "src\FifaApp.Data\FifaApp.Data.csproj", "{F12EDE1F-5272-4A9A-9174-56E85E22BB37}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FifaApp.Web", "src\FifaApp.Web\FifaApp.Web.csproj", "{5AAF5AC6-F45E-4220-AD80-942B70B8FA20}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{29626579-BC94-4D28-93E9-95AFA8C4350B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FifaApp.Tests", "tests\FifaApp.Tests\FifaApp.Tests.csproj", "{D33CC9DE-5409-49E7-8CE0-57FBC7AD2691}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2AAB7D10-2C09-4BBA-B578-E9B3CFFD4956}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2AAB7D10-2C09-4BBA-B578-E9B3CFFD4956}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2AAB7D10-2C09-4BBA-B578-E9B3CFFD4956}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2AAB7D10-2C09-4BBA-B578-E9B3CFFD4956}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F12EDE1F-5272-4A9A-9174-56E85E22BB37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F12EDE1F-5272-4A9A-9174-56E85E22BB37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F12EDE1F-5272-4A9A-9174-56E85E22BB37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F12EDE1F-5272-4A9A-9174-56E85E22BB37}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5AAF5AC6-F45E-4220-AD80-942B70B8FA20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AAF5AC6-F45E-4220-AD80-942B70B8FA20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AAF5AC6-F45E-4220-AD80-942B70B8FA20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AAF5AC6-F45E-4220-AD80-942B70B8FA20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D33CC9DE-5409-49E7-8CE0-57FBC7AD2691}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D33CC9DE-5409-49E7-8CE0-57FBC7AD2691}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D33CC9DE-5409-49E7-8CE0-57FBC7AD2691}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D33CC9DE-5409-49E7-8CE0-57FBC7AD2691}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2AAB7D10-2C09-4BBA-B578-E9B3CFFD4956} = {8C4985CF-F6F9-40EE-A3F6-5D035A6C748B}
+		{F12EDE1F-5272-4A9A-9174-56E85E22BB37} = {8C4985CF-F6F9-40EE-A3F6-5D035A6C748B}
+		{5AAF5AC6-F45E-4220-AD80-942B70B8FA20} = {8C4985CF-F6F9-40EE-A3F6-5D035A6C748B}
+		{D33CC9DE-5409-49E7-8CE0-57FBC7AD2691} = {29626579-BC94-4D28-93E9-95AFA8C4350B}
+	EndGlobalSection
+EndGlobal
